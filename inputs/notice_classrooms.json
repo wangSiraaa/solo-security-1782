@@ -1,0 +1,54 @@
+{
+  "_provider": "开馆簿经办人",
+  "_comment": "每间课室实际开放的半开区间 [start,end)；重复覆盖的拍只计一次。",
+  "classrooms": [
+    {
+      "classroom_id": "C-A",
+      "topics": [
+        "fire-alarm"
+      ],
+      "open_intervals": [
+        {
+          "start": 0,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "classroom_id": "C-B",
+      "topics": [
+        "fire-alarm"
+      ],
+      "open_intervals": [
+        {
+          "start": 0,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "classroom_id": "C-C",
+      "topics": [
+        "lab-hazard"
+      ],
+      "open_intervals": [
+        {
+          "start": 2,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "classroom_id": "C-D",
+      "topics": [
+        "lab-hazard"
+      ],
+      "open_intervals": [
+        {
+          "start": 0,
+          "end": 6
+        }
+      ]
+    }
+  ]
+}

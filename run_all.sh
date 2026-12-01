@@ -28,5 +28,11 @@ echo "== 4/4 端到端回归断言 =="
 python3 tests/test_end_to_end.py
 
 echo
+echo "== 5/5 警示告示时效保约：签发/收包重组核验/逐拍年龄/开放区间结算 =="
+python3 tools/make_notice_inputs.py
+python3 src/notice_guarantee.py
+python3 tests/test_notice_guarantee.py
+
+echo
 echo "全部完成。产物见 outputs/ ："
 ls -1 outputs/

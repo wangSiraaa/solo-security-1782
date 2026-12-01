@@ -1,0 +1,41 @@
+{
+  "_provider": "原稿经办人（发行人）",
+  "_comment": "警示告示原稿：同专题版号严格递增、编发拍沿公共格钟不倒走。课堂端只拿摘要，不读正文。场景请看 notice_case_files.json 的案卷引用。",
+  "topics": [
+    {
+      "topic": "fire-alarm",
+      "notices": [
+        {
+          "version": 1,
+          "issue_beat": 0,
+          "payload": "消防疏散警示 v1：本层三条通道，集合点 A。复核人：安全员甲。"
+        },
+        {
+          "version": 2,
+          "issue_beat": 2,
+          "payload": "消防疏散警示 v2：东侧通道检修，改走西侧，集合点 A。复核人：安全员甲。"
+        }
+      ]
+    },
+    {
+      "topic": "lab-hazard",
+      "notices": [
+        {
+          "version": 1,
+          "issue_beat": 0,
+          "payload": "实验室危险警示 v1：试剂柜 B-02 通风正常，常规操作。复核人：安全员乙。"
+        },
+        {
+          "version": 2,
+          "issue_beat": 1,
+          "payload": "实验室危险警示 v2：试剂柜 B-02 通风故障，禁用至复检。复核人：安全员乙。"
+        },
+        {
+          "version": 3,
+          "issue_beat": 4,
+          "payload": "实验室危险警示 v3：B-02 复检通过，恢复常规操作。复核人：安全员乙。"
+        }
+      ]
+    }
+  ]
+}

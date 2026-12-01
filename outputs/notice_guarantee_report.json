@@ -1,0 +1,734 @@
+{
+  "issuance_provider": "原稿经办人（发行人）",
+  "audits": {
+    "C-A/fire-alarm": {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "beats": [
+        {
+          "beat": 0,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 0,
+          "backed": true,
+          "deferred_newer": []
+        },
+        {
+          "beat": 1,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 1,
+          "backed": true,
+          "deferred_newer": []
+        },
+        {
+          "beat": 2,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 2,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 2,
+              "first_viewable_beat": 3,
+              "status": "in_transit",
+              "note": "该版尚未到达可看拍，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 3,
+          "latest_version": 2,
+          "issue_beat": 2,
+          "age": 1,
+          "backed": true,
+          "deferred_newer": []
+        },
+        {
+          "beat": 4,
+          "latest_version": 2,
+          "issue_beat": 2,
+          "age": 2,
+          "backed": true,
+          "deferred_newer": []
+        },
+        {
+          "beat": 5,
+          "latest_version": 2,
+          "issue_beat": 2,
+          "age": 3,
+          "backed": true,
+          "deferred_newer": []
+        }
+      ],
+      "unbacked_beats": [],
+      "total_age_backed": 9
+    },
+    "C-B/fire-alarm": {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "beats": [
+        {
+          "beat": 0,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 0,
+          "backed": true,
+          "deferred_newer": []
+        },
+        {
+          "beat": 1,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 1,
+          "backed": true,
+          "deferred_newer": []
+        },
+        {
+          "beat": 2,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 2,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 2,
+              "first_viewable_beat": 5,
+              "status": "in_transit",
+              "note": "该版尚未到达可看拍，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 3,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 3,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 2,
+              "first_viewable_beat": 5,
+              "status": "partial",
+              "note": "半张新页（缺帧），本拍不可看，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 4,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 4,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 2,
+              "first_viewable_beat": 5,
+              "status": "in_transit",
+              "note": "该版尚未到达可看拍，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 5,
+          "latest_version": 2,
+          "issue_beat": 2,
+          "age": 3,
+          "backed": true,
+          "deferred_newer": []
+        }
+      ],
+      "unbacked_beats": [],
+      "total_age_backed": 13
+    },
+    "C-C/lab-hazard": {
+      "classroom": "C-C",
+      "topic": "lab-hazard",
+      "beats": [
+        {
+          "beat": 0,
+          "latest_version": null,
+          "issue_beat": null,
+          "age": null,
+          "backed": false,
+          "deferred_newer": [
+            {
+              "version": 1,
+              "issue_beat": 0,
+              "first_viewable_beat": 2,
+              "status": "in_transit",
+              "note": "该版尚未到达可看拍，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 1,
+          "latest_version": null,
+          "issue_beat": null,
+          "age": null,
+          "backed": false,
+          "deferred_newer": [
+            {
+              "version": 1,
+              "issue_beat": 0,
+              "first_viewable_beat": 2,
+              "status": "in_transit",
+              "note": "该版尚未到达可看拍，不刷新年龄"
+            },
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 2,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 3,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 3,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 4,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 4,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            },
+            {
+              "version": 3,
+              "issue_beat": 4,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 5,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 5,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            },
+            {
+              "version": 3,
+              "issue_beat": 4,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        }
+      ],
+      "unbacked_beats": [
+        0,
+        1
+      ],
+      "total_age_backed": 14
+    },
+    "C-D/lab-hazard": {
+      "classroom": "C-D",
+      "topic": "lab-hazard",
+      "beats": [
+        {
+          "beat": 0,
+          "latest_version": null,
+          "issue_beat": null,
+          "age": null,
+          "backed": false,
+          "deferred_newer": [
+            {
+              "version": 1,
+              "issue_beat": 0,
+              "first_viewable_beat": 3,
+              "status": "in_transit",
+              "note": "该版尚未到达可看拍，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 1,
+          "latest_version": null,
+          "issue_beat": null,
+          "age": null,
+          "backed": false,
+          "deferred_newer": [
+            {
+              "version": 1,
+              "issue_beat": 0,
+              "first_viewable_beat": 3,
+              "status": "in_transit",
+              "note": "该版尚未到达可看拍，不刷新年龄"
+            },
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 2,
+          "latest_version": null,
+          "issue_beat": null,
+          "age": null,
+          "backed": false,
+          "deferred_newer": [
+            {
+              "version": 1,
+              "issue_beat": 0,
+              "first_viewable_beat": 3,
+              "status": "in_transit",
+              "note": "该版尚未到达可看拍，不刷新年龄"
+            },
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 3,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 3,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 4,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 4,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            },
+            {
+              "version": 3,
+              "issue_beat": 4,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        },
+        {
+          "beat": 5,
+          "latest_version": 1,
+          "issue_beat": 0,
+          "age": 5,
+          "backed": true,
+          "deferred_newer": [
+            {
+              "version": 2,
+              "issue_beat": 1,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            },
+            {
+              "version": 3,
+              "issue_beat": 4,
+              "first_viewable_beat": null,
+              "status": "not_arrived",
+              "note": "订过却未到，本拍不可看，不刷新年龄"
+            }
+          ]
+        }
+      ],
+      "unbacked_beats": [
+        0,
+        1,
+        2
+      ],
+      "total_age_backed": 12
+    }
+  },
+  "case_settlements": {
+    "CASE-A": {
+      "first_settlement": {
+        "voucher_id": "V-A",
+        "case_id": "CASE-A",
+        "already_settled": false,
+        "deposit_before": 100,
+        "deposit_after": 100,
+        "total_refund": 0,
+        "topics": [
+          {
+            "topic": "fire-alarm",
+            "quota": 9,
+            "rate_per_unit": 1,
+            "open_beats": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "accumulated_age": 9,
+            "excess": 0,
+            "refund_uncapped": 0,
+            "refund_paid": 0,
+            "suspended": false,
+            "unbacked_open_beats": [],
+            "note": "开放期内全部拍具证，正常结付"
+          }
+        ]
+      },
+      "replay_settlement_already_settled": true,
+      "note": ""
+    },
+    "CASE-B": {
+      "first_settlement": {
+        "voucher_id": "V-B",
+        "case_id": "CASE-B",
+        "already_settled": false,
+        "deposit_before": 100,
+        "deposit_after": 96,
+        "total_refund": 4,
+        "topics": [
+          {
+            "topic": "fire-alarm",
+            "quota": 9,
+            "rate_per_unit": 1,
+            "open_beats": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "accumulated_age": 13,
+            "excess": 4,
+            "refund_uncapped": 4,
+            "refund_paid": 4,
+            "suspended": false,
+            "unbacked_open_beats": [],
+            "note": "开放期内全部拍具证，正常结付"
+          }
+        ]
+      },
+      "replay_settlement_already_settled": true,
+      "note": ""
+    },
+    "CASE-A-Q8": {
+      "first_settlement": {
+        "voucher_id": "V-A-Q8",
+        "case_id": "CASE-A-Q8",
+        "already_settled": false,
+        "deposit_before": 100,
+        "deposit_after": 99,
+        "total_refund": 1,
+        "topics": [
+          {
+            "topic": "fire-alarm",
+            "quota": 8,
+            "rate_per_unit": 1,
+            "open_beats": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "accumulated_age": 9,
+            "excess": 1,
+            "refund_uncapped": 1,
+            "refund_paid": 1,
+            "suspended": false,
+            "unbacked_open_beats": [],
+            "note": "开放期内全部拍具证，正常结付"
+          }
+        ]
+      },
+      "replay_settlement_already_settled": true,
+      "note": "原传输，仅换额度"
+    },
+    "CASE-C": {
+      "first_settlement": {
+        "voucher_id": "V-C",
+        "case_id": "CASE-C",
+        "already_settled": false,
+        "deposit_before": 100,
+        "deposit_after": 96,
+        "total_refund": 4,
+        "topics": [
+          {
+            "topic": "lab-hazard",
+            "quota": 10,
+            "rate_per_unit": 1,
+            "open_beats": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "accumulated_age": 14,
+            "excess": 4,
+            "refund_uncapped": 4,
+            "refund_paid": 4,
+            "suspended": false,
+            "unbacked_open_beats": [],
+            "note": "开放期内全部拍具证，正常结付"
+          }
+        ]
+      },
+      "replay_settlement_already_settled": true,
+      "note": ""
+    },
+    "CASE-D": {
+      "first_settlement": {
+        "voucher_id": "V-D",
+        "case_id": "CASE-D",
+        "already_settled": false,
+        "deposit_before": 100,
+        "deposit_after": 100,
+        "total_refund": 0,
+        "topics": [
+          {
+            "topic": "lab-hazard",
+            "quota": 8,
+            "rate_per_unit": 1,
+            "open_beats": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "accumulated_age": 12,
+            "excess": 0,
+            "refund_uncapped": 0,
+            "refund_paid": 0,
+            "suspended": true,
+            "unbacked_open_beats": [
+              0,
+              1,
+              2
+            ],
+            "note": "开放拍 [0, 1, 2] 年龄无凭，挂起本期赔付；已具证的开放拍暂不结付"
+          }
+        ]
+      },
+      "replay_settlement_already_settled": true,
+      "note": ""
+    },
+    "CASE-D-REOPEN": {
+      "first_settlement": {
+        "voucher_id": "V-D-REOPEN",
+        "case_id": "CASE-D-REOPEN",
+        "already_settled": false,
+        "deposit_before": 100,
+        "deposit_after": 96,
+        "total_refund": 4,
+        "topics": [
+          {
+            "topic": "lab-hazard",
+            "quota": 8,
+            "rate_per_unit": 1,
+            "open_beats": [
+              3,
+              4,
+              5
+            ],
+            "accumulated_age": 12,
+            "excess": 4,
+            "refund_uncapped": 4,
+            "refund_paid": 4,
+            "suspended": false,
+            "unbacked_open_beats": [],
+            "note": "开放期内全部拍具证，正常结付"
+          }
+        ]
+      },
+      "replay_settlement_already_settled": true,
+      "note": "新案卷重开：仅承保已具证的后段"
+    },
+    "CASE-CAP": {
+      "first_settlement": {
+        "voucher_id": "V-CAP",
+        "case_id": "CASE-CAP",
+        "already_settled": false,
+        "deposit_before": 3,
+        "deposit_after": 0,
+        "total_refund": 3,
+        "topics": [
+          {
+            "topic": "fire-alarm",
+            "quota": 9,
+            "rate_per_unit": 1,
+            "open_beats": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "accumulated_age": 13,
+            "excess": 4,
+            "refund_uncapped": 4,
+            "refund_paid": 3,
+            "suspended": false,
+            "unbacked_open_beats": [],
+            "note": "超出剩余保证金：应退 4，实退 3"
+          }
+        ]
+      },
+      "replay_settlement_already_settled": true,
+      "note": "应退4、保证金仅3 -> 实退3（封顶）"
+    }
+  },
+  "classroom_queries": {
+    "C-B_beat3_new_not_arrived": {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "beat": 3,
+      "age": 3,
+      "backed": true,
+      "latest_version": 1,
+      "issue_beat": 0,
+      "why_newer_not_counted": [
+        {
+          "version": 2,
+          "issue_beat": 2,
+          "first_viewable_beat": 5,
+          "status": "partial",
+          "note": "半张新页（缺帧），本拍不可看，不刷新年龄"
+        }
+      ],
+      "explanation": "当拍所见最新可看版为 v1（编发拍 0），年龄 = 3 − 0 = 3。",
+      "payout_impact": "若 v2（编发拍 2）本拍已可看，年龄本可降到 1；但它 partial，故本拍仍按 v1 记 3，赔付未减轻。"
+    },
+    "C-B_beat4_new_not_arrived": {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "beat": 4,
+      "age": 4,
+      "backed": true,
+      "latest_version": 1,
+      "issue_beat": 0,
+      "why_newer_not_counted": [
+        {
+          "version": 2,
+          "issue_beat": 2,
+          "first_viewable_beat": 5,
+          "status": "in_transit",
+          "note": "该版尚未到达可看拍，不刷新年龄"
+        }
+      ],
+      "explanation": "当拍所见最新可看版为 v1（编发拍 0），年龄 = 4 − 0 = 4。",
+      "payout_impact": "若 v2（编发拍 2）本拍已可看，年龄本可降到 2；但它 in_transit，故本拍仍按 v1 记 4，赔付未减轻。"
+    },
+    "C-D_beat0_unbacked": {
+      "classroom": "C-D",
+      "topic": "lab-hazard",
+      "beat": 0,
+      "age": null,
+      "backed": false,
+      "latest_version": null,
+      "issue_beat": null,
+      "why_newer_not_counted": [
+        {
+          "version": 1,
+          "issue_beat": 0,
+          "first_viewable_beat": 3,
+          "status": "in_transit",
+          "note": "该版尚未到达可看拍，不刷新年龄"
+        }
+      ],
+      "explanation": "当拍没有可验的在架旧版，年龄无凭，须明列。",
+      "payout_impact": "本拍无可看更新版在途，赔付按当前所见最新版计。"
+    },
+    "C-C_beat0_unbacked_but_not_open": {
+      "classroom": "C-C",
+      "topic": "lab-hazard",
+      "beat": 0,
+      "age": null,
+      "backed": false,
+      "latest_version": null,
+      "issue_beat": null,
+      "why_newer_not_counted": [
+        {
+          "version": 1,
+          "issue_beat": 0,
+          "first_viewable_beat": 2,
+          "status": "in_transit",
+          "note": "该版尚未到达可看拍，不刷新年龄"
+        }
+      ],
+      "explanation": "当拍没有可验的在架旧版，年龄无凭，须明列。",
+      "payout_impact": "本拍无可看更新版在途，赔付按当前所见最新版计。"
+    }
+  }
+}

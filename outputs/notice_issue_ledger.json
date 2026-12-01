@@ -1,0 +1,45 @@
+{
+  "provider": "原稿经办人（发行人）",
+  "topics": [
+    {
+      "topic": "fire-alarm",
+      "notices": [
+        {
+          "topic": "fire-alarm",
+          "version": 1,
+          "issue_beat": 0,
+          "digest": "07c508f1358721bd6f167b618eb770b31fa679fb59f0144f66e07087a6985733"
+        },
+        {
+          "topic": "fire-alarm",
+          "version": 2,
+          "issue_beat": 2,
+          "digest": "547978848c47be308935a0c80b5a4071ec445fe3846eb57a8d4d1b3b29115589"
+        }
+      ]
+    },
+    {
+      "topic": "lab-hazard",
+      "notices": [
+        {
+          "topic": "lab-hazard",
+          "version": 1,
+          "issue_beat": 0,
+          "digest": "72beb590ad97170218d9275bf0992db80f90765644f0ce6455ba42c5022bb1d8"
+        },
+        {
+          "topic": "lab-hazard",
+          "version": 2,
+          "issue_beat": 1,
+          "digest": "94fdbf4aade1e69c6a8f39accfb28bf788a4c8e5de9fe566dbd3834e30dc0b61"
+        },
+        {
+          "topic": "lab-hazard",
+          "version": 3,
+          "issue_beat": 4,
+          "digest": "7bf3b13d0d495c016a936c9e3cd122bc65db6bc03b06764ab0678ec6a3bbaf0a"
+        }
+      ]
+    }
+  ]
+}

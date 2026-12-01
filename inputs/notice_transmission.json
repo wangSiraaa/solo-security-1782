@@ -1,0 +1,326 @@
+{
+  "_provider": "传输回放经办人",
+  "_comment": "逐帧收包事件；payload_b64 为分片原始字节。crc_ok=false 表示到达帧损坏。",
+  "events": [
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 0,
+      "seq": 0,
+      "total": 4,
+      "payload_b64": "5raI6Ziy55aP5pWj6K2m56S6IHYx77ya",
+      "crc": "c544eeaa"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 0,
+      "seq": 1,
+      "total": 4,
+      "payload_b64": "5pys5bGC5LiJ5p2h6YCa6YGT77yM6ZuG",
+      "crc": "7af124a7"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 0,
+      "seq": 2,
+      "total": 4,
+      "payload_b64": "5ZCI54K5IEHjgILlpI3moLjkurrvvJrl",
+      "crc": "8da04ebf"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 0,
+      "seq": 3,
+      "total": 4,
+      "payload_b64": "ronlhajlkZjnlLLjgII=",
+      "crc": "5b464357"
+    },
+    {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 0,
+      "seq": 0,
+      "total": 4,
+      "payload_b64": "5raI6Ziy55aP5pWj6K2m56S6IHYx77ya",
+      "crc": "c544eeaa"
+    },
+    {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 0,
+      "seq": 1,
+      "total": 4,
+      "payload_b64": "5pys5bGC5LiJ5p2h6YCa6YGT77yM6ZuG",
+      "crc": "7af124a7"
+    },
+    {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 0,
+      "seq": 2,
+      "total": 4,
+      "payload_b64": "5ZCI54K5IEHjgILlpI3moLjkurrvvJrl",
+      "crc": "8da04ebf"
+    },
+    {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 0,
+      "seq": 3,
+      "total": 4,
+      "payload_b64": "ronlhajlkZjnlLLjgII=",
+      "crc": "5b464357"
+    },
+    {
+      "classroom": "C-C",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 2,
+      "seq": 0,
+      "total": 5,
+      "payload_b64": "5a6e6aqM5a6k5Y2x6Zmp6K2m56S6IHYx",
+      "crc": "6c306a01"
+    },
+    {
+      "classroom": "C-C",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 2,
+      "seq": 1,
+      "total": 5,
+      "payload_b64": "77ya6K+V5YmC5p+cIEItMDIg6YCa6aOO",
+      "crc": "adcc87eb"
+    },
+    {
+      "classroom": "C-C",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 2,
+      "seq": 2,
+      "total": 5,
+      "payload_b64": "5q2j5bi477yM5bi46KeE5pON5L2c44CC",
+      "crc": "6e9fc3fd"
+    },
+    {
+      "classroom": "C-C",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 2,
+      "seq": 3,
+      "total": 5,
+      "payload_b64": "5aSN5qC45Lq677ya5a6J5YWo5ZGY5LmZ",
+      "crc": "72ef446f"
+    },
+    {
+      "classroom": "C-C",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 2,
+      "seq": 4,
+      "total": 5,
+      "payload_b64": "44CC",
+      "crc": "6cd0cdac"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 3,
+      "seq": 0,
+      "total": 5,
+      "payload_b64": "5raI6Ziy55aP5pWj6K2m56S6IHYy77ya",
+      "crc": "d7f14144"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 3,
+      "seq": 1,
+      "total": 5,
+      "payload_b64": "5Lic5L6n6YCa6YGT5qOA5L+u77yM5pS5",
+      "crc": "286471d5"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 3,
+      "seq": 2,
+      "total": 5,
+      "payload_b64": "6LWw6KW/5L6n77yM6ZuG5ZCI54K5IEHj",
+      "crc": "e5512d10"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 3,
+      "seq": 3,
+      "total": 5,
+      "payload_b64": "gILlpI3moLjkurrvvJrlronlhajlkZjn",
+      "crc": "c7873008"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 3,
+      "seq": 4,
+      "total": 5,
+      "payload_b64": "lLLjgII=",
+      "crc": "c64ee462"
+    },
+    {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 3,
+      "seq": 0,
+      "total": 5,
+      "payload_b64": "5raI6Ziy55aP5pWj6K2m56S6IHYy77ya",
+      "crc": "d7f14144"
+    },
+    {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 3,
+      "seq": 1,
+      "total": 5,
+      "payload_b64": "5Lic5L6n6YCa6YGT5qOA5L+u77yM5pS5",
+      "crc": "286471d5"
+    },
+    {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 3,
+      "seq": 2,
+      "total": 5,
+      "payload_b64": "6LWw6KW/5L6n77yM6ZuG5ZCI54K5IEHj",
+      "crc": "e5512d10"
+    },
+    {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 3,
+      "seq": 3,
+      "total": 5,
+      "payload_b64": "gILlpI3moLjkurrvvJrlronlhajlkZjn",
+      "crc": "c7873008"
+    },
+    {
+      "classroom": "C-D",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 3,
+      "seq": 0,
+      "total": 5,
+      "payload_b64": "5a6e6aqM5a6k5Y2x6Zmp6K2m56S6IHYx",
+      "crc": "6c306a01"
+    },
+    {
+      "classroom": "C-D",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 3,
+      "seq": 1,
+      "total": 5,
+      "payload_b64": "77ya6K+V5YmC5p+cIEItMDIg6YCa6aOO",
+      "crc": "adcc87eb"
+    },
+    {
+      "classroom": "C-D",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 3,
+      "seq": 2,
+      "total": 5,
+      "payload_b64": "5q2j5bi477yM5bi46KeE5pON5L2c44CC",
+      "crc": "6e9fc3fd"
+    },
+    {
+      "classroom": "C-D",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 3,
+      "seq": 3,
+      "total": 5,
+      "payload_b64": "5aSN5qC45Lq677ya5a6J5YWo5ZGY5LmZ",
+      "crc": "72ef446f"
+    },
+    {
+      "classroom": "C-D",
+      "topic": "lab-hazard",
+      "version": 1,
+      "beat": 3,
+      "seq": 4,
+      "total": 5,
+      "payload_b64": "44CC",
+      "crc": "6cd0cdac"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 4,
+      "seq": 0,
+      "total": 4,
+      "payload_b64": "5raI6Ziy55aP5pWj6K2m56S6IHYx77ya",
+      "crc": "c544eeaa"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 4,
+      "seq": 1,
+      "total": 4,
+      "payload_b64": "5pys5bGC5LiJ5p2h6YCa6YGT77yM6ZuG",
+      "crc": "7af124a7"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 4,
+      "seq": 2,
+      "total": 4,
+      "payload_b64": "5ZCI54K5IEHjgILlpI3moLjkurrvvJrl",
+      "crc": "8da04ebf"
+    },
+    {
+      "classroom": "C-A",
+      "topic": "fire-alarm",
+      "version": 1,
+      "beat": 4,
+      "seq": 3,
+      "total": 4,
+      "payload_b64": "ronlhajlkZjnlLLjgII=",
+      "crc": "5b464357"
+    },
+    {
+      "classroom": "C-B",
+      "topic": "fire-alarm",
+      "version": 2,
+      "beat": 5,
+      "seq": 4,
+      "total": 5,
+      "payload_b64": "lLLjgII=",
+      "crc": "c64ee462"
+    }
+  ]
+}

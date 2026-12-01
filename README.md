@@ -23,6 +23,7 @@
 | 缓冲区重建目录页/样件、回执、逾窗核实 | CRC32 分片重组 + SHA256 清单核对 + 截止期审计 | `src/framing.py`、`src/driver.py` |
 | 反事实一：换一笔回波所属分支 | 叠合回波改挂 solo，边缘时隙收回，承诺件仍按时 | `src/training.py: reassign_echo_branch` |
 | 反事实二：仅换慢恢复接收器 | r=2 顶掉 ACK 窗强制留空并登记逾窗，目录页仍按时 | `inputs/stage2_receivers_slow.json` |
+| 安全告示时效保约（旁挂子系统） | 签发 / 收包重组核验 / 逐拍年龄 / 开放区间结算 | `src/notice_*.py`、`tests/test_notice_guarantee.py` |
 
 ## 二、两阶段与门禁
 
@@ -65,9 +66,15 @@ src/
   scheduler.py                  半双工时隙调度（两方案）
   driver.py                     物理层仿真 + 双独立驱动 + 闭环 ACK 档
   verify.py                     接入台总编排与核验（阶段二）
+  notice_issuance.py            告示签发：版号严格递增 / 编发拍不倒走 / 摘要（旁挂）
+  notice_reception.py           收包→跨拍重组→CRC/摘要核验→首次可看拍（旁挂）
+  notice_audit.py               逐拍年龄：最新可看版、同拍取新、在途不刷新、无凭明列（旁挂）
+  notice_settlement.py          开放区间去重、额度/返点/封顶、凭单幂等、挂起/重开（旁挂）
+  notice_guarantee.py           告示时效保约总编排 → 逐拍证据报告（旁挂）
 tools/make_observations.py      由虚构真值生成区间观测
-tests/                          数值核心自测 + 端到端回归（含门禁测试）
-outputs/                        维护依据、凸包、移交约束、载荷、核验报告
+tools/make_notice_inputs.py     生成告示传输回放/课室开放/合同案卷（确定性）
+tests/                          数值核心自测 + 端到端回归 + 告示时效保约回归（含门禁）
+outputs/                        维护依据、凸包、移交约束、载荷、核验报告、告示报告
 run_all.sh                      一键离线复跑
 ```
 
@@ -81,6 +88,10 @@ python3 src/patrol_analysis.py
 python3 src/verify.py
 python3 tests/test_lp_core.py
 python3 tests/test_end_to_end.py
+# 告示时效保约子系统
+python3 tools/make_notice_inputs.py
+python3 src/notice_guarantee.py
+python3 tests/test_notice_guarantee.py
 ```
 
 ## 六、关键结论（一次复跑的代表性输出）
@@ -94,3 +105,50 @@ python3 tests/test_end_to_end.py
 
 所有数值经 `tests/test_lp_core.py` 的 2000 个随机可行 LP（可行性、目标值与解严格
 一致、随机可行点最优性）与顶点/范围交叉一致性校验。
+
+## 七、安全告示时效保约（旁挂子系统）
+
+在原有“普通目录预约”管线之外，新增一套**安全告示时效保约**子系统；
+它复用同一分帧/CRC32/清单核验与开放式时隙记号，但自成一门，**不改变**原有
+维护阶段与接入台门禁的行为（`run_all.sh` 末尾单独跑，旧断言全部照旧通过）。
+
+### 7.1 四路经办人（事实来源分离）
+
+| 事实 | 经办人 | 文件 |
+| --- | --- | --- |
+| 原稿：专题/版号/编发拍/摘要 | 原稿经办人（发行人） | `inputs/notice_issuance.json` → `outputs/notice_issue_ledger.json` |
+| 收包事件：逐帧到达拍、缺帧、损坏 | 传输回放经办人 | `inputs/notice_transmission.json`（`tools/make_notice_inputs.py`） |
+| 开放半开区间 `[start,end)` | 开馆簿经办人 | `inputs/notice_classrooms.json` |
+| 合同：额度/返点/保证金/案卷 | 合同经办人 | `inputs/notice_cases.json` |
+
+课堂端只拿**摘要**，不读原稿正文（签发清单 `public_view` 剔除 payload）。
+
+### 7.2 语义与实现要点
+
+- **签发约束**（`src/notice_issuance.py`）：同专题版号严格递增、编发拍不倒走，
+  违反即拒绝签发（`ManuscriptError`）。
+- **收包→重组→核验**（`src/notice_reception.py`）：分片**跨拍累积**后再判定可看；
+  须全帧到齐、全部 CRC 通过、重组体 SHA256 与摘要一致。半张新页（缺帧）、
+  订过未到、验件失败均不产出可看拍，并记录**当拍**状态（`partial/not_arrived/digest_failed`）。
+- **逐拍年龄**（`src/notice_audit.py`）：当拍先办理已完整收齐的告示；年龄
+  = 当前拍号 − 所见**最新可看版**的编发拍。迟到旧版不顶替（取版号 max）；
+  同拍全收两版取新；无任何可看版本的拍**明列无凭**，不默算。
+- **开放区间结算**（`src/notice_settlement.py`）：课室开放区间并集**去重**；各专题
+  独立结，超额每单位返点、封顶于剩余保证金；凭单**幂等**（同 id 重投不再退，跨案卷
+  也共享去重）；开放拍无凭 → 挂起本期，**非开放**拍无凭不拖住已具证的款；
+  **重开**用新 `case_id`、承保时段 `period` 收窄到已具证段即可结付。
+- **课室可查“在途新页为何没减赔”**（`explain_beat`）：当拍列出尚未可看的更新版
+  及其当拍状态，并算出“若本拍可看本可降到多少年龄”，说明赔付为何未减轻。
+
+### 7.3 题面数值核对（`tests/test_notice_guarantee.py` 固化）
+
+- 场景 A（v1 编发0课初在架；v2 编发2、拍3 全到；拍4 旧版补传）：年龄
+  `0,1,2,1,2,3`，合计 **9**；旧版补传不改（拍4 仍 2）。
+- 场景 B（第3拍缺末帧、第5拍补齐）：年龄 `0,1,2,3,4,3`，合计 **13**。
+- 额度9/每超1退1/保证金充足：A 退 **0**、B 退 **4**；原传输换额度8：退 **1**；
+  应退4但保证金仅3 → 实退 **3**（封顶）。
+- 无凭：C-D 开放 `[0,6)` 而告示拍3 才可看 → 拍0/1/2 无凭挂起；C-C 开放 `[2,6)`，
+  拍0/1 无凭但在开放区间外 → 不拖住 → 正常结付；新案卷重开 `[3,6)` → 退 4。
+
+产物：`outputs/notice_issue_ledger.json`、`outputs/notice_guarantee_report.json`。
+

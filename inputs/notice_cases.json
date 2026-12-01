@@ -1,0 +1,513 @@
+{
+  "_provider": "合同经办人",
+  "_comment": "各案卷各自签发凭单；重开须使用新 case_id。deposit 为初始保证金。",
+  "cases": [
+    {
+      "case_id": "CASE-A",
+      "covered_classrooms": [
+        "C-A"
+      ],
+      "covered_topics": [
+        "fire-alarm"
+      ],
+      "period": [
+        0,
+        6
+      ],
+      "initial_deposit": 100,
+      "classrooms": [
+        {
+          "classroom_id": "C-A",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-B",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-C",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 2,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-D",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ],
+      "contracts": [
+        {
+          "topic": "fire-alarm",
+          "quota": 9,
+          "rate_per_unit": 1
+        }
+      ],
+      "voucher_id": "V-A"
+    },
+    {
+      "case_id": "CASE-B",
+      "covered_classrooms": [
+        "C-B"
+      ],
+      "covered_topics": [
+        "fire-alarm"
+      ],
+      "period": [
+        0,
+        6
+      ],
+      "initial_deposit": 100,
+      "classrooms": [
+        {
+          "classroom_id": "C-A",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-B",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-C",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 2,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-D",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ],
+      "contracts": [
+        {
+          "topic": "fire-alarm",
+          "quota": 9,
+          "rate_per_unit": 1
+        }
+      ],
+      "voucher_id": "V-B"
+    },
+    {
+      "case_id": "CASE-A-Q8",
+      "covered_classrooms": [
+        "C-A"
+      ],
+      "covered_topics": [
+        "fire-alarm"
+      ],
+      "period": [
+        0,
+        6
+      ],
+      "initial_deposit": 100,
+      "classrooms": [
+        {
+          "classroom_id": "C-A",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-B",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-C",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 2,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-D",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ],
+      "contracts": [
+        {
+          "topic": "fire-alarm",
+          "quota": 8,
+          "rate_per_unit": 1
+        }
+      ],
+      "voucher_id": "V-A-Q8",
+      "_note": "原传输，仅换额度"
+    },
+    {
+      "case_id": "CASE-C",
+      "covered_classrooms": [
+        "C-C"
+      ],
+      "covered_topics": [
+        "lab-hazard"
+      ],
+      "period": [
+        2,
+        6
+      ],
+      "initial_deposit": 100,
+      "classrooms": [
+        {
+          "classroom_id": "C-A",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-B",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-C",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 2,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-D",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ],
+      "contracts": [
+        {
+          "topic": "lab-hazard",
+          "quota": 10,
+          "rate_per_unit": 1
+        }
+      ],
+      "voucher_id": "V-C"
+    },
+    {
+      "case_id": "CASE-D",
+      "covered_classrooms": [
+        "C-D"
+      ],
+      "covered_topics": [
+        "lab-hazard"
+      ],
+      "period": [
+        0,
+        6
+      ],
+      "initial_deposit": 100,
+      "classrooms": [
+        {
+          "classroom_id": "C-A",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-B",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-C",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 2,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-D",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ],
+      "contracts": [
+        {
+          "topic": "lab-hazard",
+          "quota": 8,
+          "rate_per_unit": 1
+        }
+      ],
+      "voucher_id": "V-D"
+    },
+    {
+      "case_id": "CASE-D-REOPEN",
+      "covered_classrooms": [
+        "C-D"
+      ],
+      "covered_topics": [
+        "lab-hazard"
+      ],
+      "period": [
+        3,
+        6
+      ],
+      "initial_deposit": 100,
+      "classrooms": [
+        {
+          "classroom_id": "C-A",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-B",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-C",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 2,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-D",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ],
+      "contracts": [
+        {
+          "topic": "lab-hazard",
+          "quota": 8,
+          "rate_per_unit": 1
+        }
+      ],
+      "voucher_id": "V-D-REOPEN",
+      "_note": "新案卷重开：仅承保已具证的后段"
+    },
+    {
+      "case_id": "CASE-CAP",
+      "covered_classrooms": [
+        "C-B"
+      ],
+      "covered_topics": [
+        "fire-alarm"
+      ],
+      "period": [
+        0,
+        6
+      ],
+      "initial_deposit": 3,
+      "classrooms": [
+        {
+          "classroom_id": "C-A",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-B",
+          "topics": [
+            "fire-alarm"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-C",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 2,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "classroom_id": "C-D",
+          "topics": [
+            "lab-hazard"
+          ],
+          "open_intervals": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ],
+      "contracts": [
+        {
+          "topic": "fire-alarm",
+          "quota": 9,
+          "rate_per_unit": 1
+        }
+      ],
+      "voucher_id": "V-CAP",
+      "_note": "应退4、保证金仅3 -> 实退3（封顶）"
+    }
+  ]
+}
